@@ -1,0 +1,6 @@
+.godot/
+build/
+out/
+icon.png
+icon.png.import
+*.apk
